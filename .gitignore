@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# YouTube authentication tokens (development only)
+.youtube-tokens.json
+
 # vercel
 .vercel
 
